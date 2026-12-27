@@ -1,0 +1,38 @@
+countdown-seconds: 180
+leash-radius: 40
+ability-min-seconds: 8
+ability-max-seconds: 15
+# most-damage - кто нанёс больше урона, last-hit - кто добил
+winner: most-damage
+
+# ВАЖНО: замените reward-commands на команды вашего плагина с легендарным оружием.
+# Сейчас выдаются обычные предметы с названием - только для проверки.
+bosses:
+  frost:
+    name: "<aqua><bold>Крио-Снайпер «Хлад»"
+    weapon: "<aqua>Ледяной арбалет"
+    model-id: "boss_frost"
+    health: 600
+    reward-commands:
+      - 'minecraft:give %player% minecraft:crossbow[minecraft:custom_name={text:"Ледяной арбалет",color:"aqua"}] 1'
+  blood:
+    name: "<dark_red><bold>Багровый Мясник «Кровожад»"
+    weapon: "<red>Кровавый клинок"
+    model-id: "boss_blood"
+    health: 800
+    reward-commands:
+      - 'minecraft:give %player% minecraft:netherite_sword[minecraft:custom_name={text:"Кровавый клинок",color:"dark_red"}] 1'
+  shadow:
+    name: "<dark_purple><bold>Повелитель Кошмаров «Мрак»"
+    weapon: "<dark_purple>Меч теней"
+    model-id: "boss_shadow"
+    health: 500
+    reward-commands:
+      - 'minecraft:give %player% minecraft:netherite_sword[minecraft:custom_name={text:"Меч теней",color:"dark_purple"}] 1'
+  abyss:
+    name: "<dark_aqua><bold>Владыка Пучины «Тритон»"
+    weapon: "<dark_aqua>Оска глубин"
+    model-id: "boss_abyss"
+    health: 700
+    reward-commands:
+      - 'minecraft:give %player% minecraft:trident[minecraft:custom_name={text:"Оска глубин",color:"dark_aqua"}] 1'

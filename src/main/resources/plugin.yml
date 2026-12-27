@@ -1,0 +1,13 @@
+name: EventBoss
+version: '${project.version}'
+main: ru.eventboss.EventBossPlugin
+api-version: '1.21'
+softdepend: [ModelEngine]
+commands:
+  eventboss:
+    description: Управление ивентом мировых боссов
+    usage: /eventboss <spawn|random|stop|tp>
+    permission: eventboss.admin
+permissions:
+  eventboss.admin:
+    default: op
